@@ -191,10 +191,4 @@ RESEND_FROM_EMAIL="Happy Steps Learning <onboarding@resend.dev>"
 4. Replace the example values with your actual configuration.
 5. Restart the application.
 
-**Important:**
 
-- Never publish your API key.
-- Never put private email credentials in frontend JavaScript.
-- Resend's default test sender has recipient restrictions.
-- Verify a domain you control if you need to send emails to other recipients.
-- Email delivery failures should be checked in the server logs
