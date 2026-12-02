@@ -80,7 +80,7 @@ The tutor account is created only if `ADMIN_EMAIL` and `ADMIN_PASSWORD` are set 
 
 ## Administrator email notifications
 
-The server can email the administrator when a parent submits a tutoring request or a free/reduced-fee learning-support request. It can also email the parent/guardian when a tutor changes the status of either request. The default recipient is `sk6491388@gmail.com`; it can be changed with `ADMIN_NOTIFICATION_EMAIL`. Alerts contain only basic request metadata and the parent's contact email. They deliberately do not include a child's display name or sensitive free-text family circumstances. A failed email does not prevent the request from being saved.
+The server can email the administrator when a parent submits a tutoring request or a free/reduced-fee learning-support request. It can also email the parent/guardian when a tutor changes the status of either request. The default recipient is `Configured privately using ADMIN_NOTIFICATION_EMAIL in .env`; it can be changed with `ADMIN_NOTIFICATION_EMAIL`. Alerts contain only basic request metadata and the parent's contact email. They deliberately do not include a child's display name or sensitive free-text family circumstances. A failed email does not prevent the request from being saved.
 
 1. Create a free Resend account at https://resend.com/ and create an API key.
 2. For an initial test, Resend's `onboarding@resend.dev` sender can only be used within Resend's permitted test-recipient restrictions (typically the account owner's verified email). If the recipient is not permitted, verify a domain you control in Resend and use a sender address on that domain.
