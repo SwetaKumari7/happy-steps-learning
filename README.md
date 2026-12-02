@@ -122,7 +122,3 @@ Supabase pricing and free-plan limitations: https://supabase.com/pricing
 - Publish an accurate privacy notice, obtain required parental consent, establish safeguarding and complaint procedures, and obtain appropriate professional review before real-world launch.
 - Do not claim that the initiative is a school, government programme, registered charity or scholarship fund unless that status is actually established.
 
-## GitHub publishing
-
-Never upload `.env`, `data/`, database files or `node_modules/`. Use `.gitignore`. Do not include real family/student data in screenshots or demo accounts.
-
