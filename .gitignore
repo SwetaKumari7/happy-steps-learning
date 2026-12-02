@@ -1,0 +1,22 @@
+node_modules/
+.env
+data/
+*.log
+.DS_Store
+
+# Private configuration and data
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Local databases and sessions
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Logs
+npm-debug.log*
